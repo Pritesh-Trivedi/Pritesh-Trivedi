@@ -1,18 +1,88 @@
-# 💫 About Me:
-Hi, I'm Pritesh Trivedi 👋  <br>I'm an Information Technology undergrad at St. Francis Institute of Technology passionate about building real-world tech solutions.  <br>I enjoy working on full-stack projects, especially those involving data, analytics, and user-focused design.<br>🔭 I’m currently working on Retailytix – a retail analytics dashboard with simulation and video-based insights  <br>🤝 I’m looking to collaborate on web development and data-driven projects  <br>🧠 I’m looking for help with improving ML model accuracy and real-time data processing  <br>🌱 I’m currently learning React, backend optimization, and machine learning integration    <br>⚡ Fun fact: I like turning simple ideas into complete working products
-
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pritesh-trivedi)
-[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:trivedipritesh005@gmail.com)
-
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Pritesh-Trivedi&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Pritesh-Trivedi&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Pritesh-Trivedi&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
+<h1 align="center">Hi 👋, I'm Pritesh Trivedi</h1>
+<h3 align="center">Information Technology Undergraduate | Full Stack Developer | ML Enthusiast</h3>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Pritesh-Trivedi&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+🎓 Information Technology student at St. Francis Institute of Technology
+
+🔭 Currently building **Retailytix**, a retail analytics dashboard featuring simulation and video-based insights
+
+🤝 Looking to collaborate on web development, analytics, and data-driven projects
+
+🧠 Interested in machine learning, backend development, and real-time data processing
+
+🌱 Currently learning React, backend optimization, and ML integration
+
+⚡ I enjoy transforming simple ideas into complete, real-world products
+
+---
+
+## 🏆 Achievements
+
+- 🏅 4th Prize Winner at Colloquium 2026 conducted by St. Francis Institute of Technology
+- 📈 CGPA: 7.5 (Till Semester 5)
+
+---
+
+## 🚀 Featured Project
+
+### Retailytix
+
+A retail analytics platform designed to provide meaningful business insights through interactive dashboards and simulations.
+
+#### Key Features
+- 📊 Sales and performance analytics
+- 🎥 Video-based customer behavior analysis
+- 📈 Interactive dashboards
+- 🔐 Authentication system for Admin and Staff
+- ⚡ Real-time metrics visualization
+
+---
+### Automatic Plant Watering System
+IoT-based smart irrigation system using ESP8266 NodeMCU.
+
+**Tech Stack:** ESP8266, Embedded C, Sensors
+
+**Features**
+- Automatic soil moisture monitoring
+- Water level detection system
+- Real-time irrigation control
+- Low-cost implementation
+
+---
+
+## 💻 Tech Stack
+
+### Languages
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+
+### Backend & Frameworks
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+
+### Databases
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+
+### Tools & Technologies
+![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-White?style=for-the-badge&logo=opencv&logoColor=white)
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=Canva&logoColor=white)
+
+---
+
+## 🌐 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pritesh-trivedi/)
+[![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:trivedipritesh005@gmail.com)
+
+### 💡 Quote
+
+> "Turning ideas into impactful products through code, data, and innovation."
+
