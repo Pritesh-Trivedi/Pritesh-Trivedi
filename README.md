@@ -1,8 +1,7 @@
 # 💫 About Me:
-Hi, I'm Pritesh Trivedi 👋  <br>I'm an Information Technology undergrad at St. Francis Institute of Technology passionate about building real-world tech solutions.  <br>I enjoy working on full-stack projects, especially those involving data, analytics, and user-focused design.<br>🔭 I’m currently working on Retailytix – a retail analytics dashboard with simulation and video-based insights  <br>🤝 I’m looking to collaborate on web development and data-driven projects  <br>🧠 I’m looking for help with improving ML model accuracy and real-time data processing  <br>🌱 I’m currently learning advanced React, backend optimization, and machine learning integration    <br>⚡ Fun fact: I like turning simple ideas into complete working products
+Hi, I'm Pritesh Trivedi 👋  <br>I'm an Information Technology undergrad at St. Francis Institute of Technology passionate about building real-world tech solutions.  <br>I enjoy working on full-stack projects, especially those involving data, analytics, and user-focused design.<br>🔭 I’m currently working on Retailytix – a retail analytics dashboard with simulation and video-based insights  <br>🤝 I’m looking to collaborate on web development and data-driven projects  <br>🧠 I’m looking for help with improving ML model accuracy and real-time data processing  <br>🌱 I’m currently learning React, backend optimization, and machine learning integration    <br>⚡ Fun fact: I like turning simple ideas into complete working products
 
 ## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_xritxsh_07)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pritesh-trivedi)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:trivedipritesh005@gmail.com)
 
