@@ -40,6 +40,22 @@ A retail analytics platform designed to provide meaningful business insights thr
 - ⚡ Real-time metrics visualization
 
 ---
+### BotBazzar
+
+A web-based AI chatbot platform built to help small businesses automate customer support, capture leads, and improve customer engagement.
+
+**Tech Stack:** HTML, CSS, JavaScript, EmailJS, GitHub Pages
+
+**Features**
+- AI-powered chatbot demo for customer interaction
+- Lead capture and automated email notification workflows
+- Responsive and user-friendly interface
+- Deployed live using GitHub Pages/Netlify
+
+🔗 Live Demo: https://bot-bazzar.netlify.app/
+
+--- 
+
 ### Automatic Plant Watering System
 IoT-based smart irrigation system using ESP8266 NodeMCU.
 
