@@ -159,20 +159,16 @@ A web-based chatbot platform designed to help small businesses automate customer
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Pritesh-Trivedi&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" alt="GitHub statistics"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pritesh-Trivedi&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=Pritesh-Trivedi&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Statistics"/>
+  <img width="40%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pritesh-Trivedi&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages"/>
 </p>
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img width="100%" src="https://github-profile-trophy.vercel.app/?username=Pritesh-Trivedi&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=6" alt="GitHub trophies"/>
-</p>
+---
 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Pritesh-Trivedi&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph"/>
+  <img width="100%" src="https://gitshine.com/graph?username=Pritesh-Trivedi&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Activity Graph"/>
 </p>
 
 ---
